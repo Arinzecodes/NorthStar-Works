@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Northstar Works | Global Logistics Solutions</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Tailwind Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        navy: {
+                            50: '#f0f4f8',
+                            100: '#d9e2ec',
+                            200: '#bcccdc',
+                            300: '#9fb3c8',
+                            400: '#829ab1',
+                            500: '#627d98',
+                            600: '#486581',
+                            700: '#334e68',
+                            800: '#243b53',
+                            900: '#102a43', // Deep Navy Primary
+                        },
+                        orange: {
+                            500: '#ff6b35', // Bright Accent Orange
+                            600: '#e55a2b',
+                        }
+                    },
+                    animation: {
+                        'fade-in-up': 'fadeInUp 0.5s ease-out',
+                        'bounce-slight': 'bounceSlight 2s infinite ease-in-out',
+                    },
+                    keyframes: {
+                        fadeInUp: {
+                            '0%': { opacity: '0', transform: 'translateY(20px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        },
+                        bounceSlight: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-5px)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Custom Scrollbar for the page */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1; 
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #cbd5e1; 
+            border-radius: 10px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #94a3b8; 
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans overflow-x-hidden antialiased">
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full bg-navy-900/95 backdrop-blur-md text-white z-40 shadow-lg border-b border-navy-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <div class="flex-shrink-0 flex items-center gap-2 cursor-pointer">
+                    <i class="fas fa-compass text-orange-500 text-3xl"></i>
+                    <span class="font-extrabold text-2xl tracking-tight">NORTHSTAR<span class="text-orange-500">WORKS</span></span>
+                </div>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex space-x-8 items-center font-medium">
+                    <a href="#" class="text-gray-300 hover:text-orange-500 transition-colors">Services</a>
+                    <a href="#" class="text-gray-300 hover:text-orange-500 transition-colors">Tracking</a>
+                    <a href="#" class="text-gray-300 hover:text-orange-500 transition-colors">Company</a>
+                    <a href="#" class="text-gray-300 hover:text-orange-500 transition-colors">Resources</a>
+                    <button class="bg-orange-500 hover:bg-orange-600 text-white px-6 py-2.5 rounded-md font-semibold transition-all shadow-md shadow-orange-500/20 hover:shadow-orange-500/40 transform hover:-translate-y-0.5">
+                        Get a Quote
+                    </button>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden flex items-center">
+                    <button class="text-gray-300 hover:text-white focus:outline-none">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative pt-20 pb-32 flex items-center min-h-[90vh]">
+        <!-- Background Image & Overlay -->
+        <div class="absolute inset-0 z-0 bg-navy-900">
+            <!-- Ensure you have this image, or it will fallback to the navy background -->
+            <img src="images/images of logistics.jpg" alt="Logistics Port" class="w-full h-full object-cover opacity-40" />
+            <div class="absolute inset-0 bg-gradient-to-r from-navy-900/95 via-navy-900/80 to-transparent"></div>
+        </div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+            <div class="max-w-2xl animate-fade-in-up">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-orange-500/10 border border-orange-500/20 text-orange-400 font-semibold text-sm mb-6">
+                    <span class="relative flex h-2 w-2">
+                      <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-orange-400 opacity-75"></span>
+                      <span class="relative inline-flex rounded-full h-2 w-2 bg-orange-500"></span>
+                    </span>
+                    Intelligent Supply Chain Operations
+                </div>
+                <h1 class="text-5xl md:text-6xl font-extrabold text-white leading-tight mb-6">
+                    Navigating your cargo <br />
+                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-orange-400 to-orange-600">beyond boundaries.</span>
+                </h1>
+                <p class="text-lg text-gray-300 mb-8 leading-relaxed max-w-xl">
+                    Northstar Works connects the globe with precision logistics, advanced tracking, and intelligent freight forwarding. Seamless, transparent, and built for the modern enterprise.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <button class="bg-orange-500 hover:bg-orange-600 text-white px-8 py-4 rounded-md font-bold text-lg transition-all shadow-lg shadow-orange-500/30 flex items-center justify-center gap-2">
+                        Start Shipping <i class="fas fa-arrow-right"></i>
+                    </button>
+                    <button class="bg-white/10 hover:bg-white/20 backdrop-blur-sm border border-white/20 text-white px-8 py-4 rounded-md font-bold text-lg transition-all flex items-center justify-center gap-2">
+                        Track Shipment <i class="fas fa-search"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Services Section -->
+    <section class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-orange-500 font-bold tracking-wide uppercase text-sm mb-2">Our Capabilities</h2>
+                <h3 class="text-3xl md:text-4xl font-extrabold text-navy-900 mb-4">End-to-end logistics solutions</h3>
+                <p class="text-gray-600 text-lg">From massive cargo ships to the final doorstep, we handle every link in your supply chain with care and precision.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Service 1: Air Freight -->
+                <div class="group bg-gray-50 border border-gray-100 rounded-xl p-8 hover:bg-navy-900 hover:text-white transition-all duration-300 shadow-sm hover:shadow-xl cursor-pointer">
+                    <div class="w-14 h-14 bg-orange-100 group-hover:bg-orange-500/20 rounded-lg flex items-center justify-center mb-6 transition-colors">
+                        <i class="fas fa-plane text-2xl text-orange-500"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-navy-900 group-hover:text-white mb-3 transition-colors">Air Freight</h4>
+                    <p class="text-gray-600 group-hover:text-gray-300 mb-6 transition-colors">Rapid, reliable air cargo solutions for time-sensitive deliveries. Global coverage with priority handling.</p>
+                    <a href="#" class="text-orange-500 font-semibold group-hover:text-orange-400 flex items-center gap-2">
+                        Learn more <i class="fas fa-arrow-right text-sm"></i>
+                    </a>
+                </div>
+
+                <!-- Service 2: Ocean Freight -->
+                <div class="group bg-gray-50 border border-gray-100 rounded-xl p-8 hover:bg-navy-900 hover:text-white transition-all duration-300 shadow-sm hover:shadow-xl cursor-pointer">
+                    <div class="w-14 h-14 bg-orange-100 group-hover:bg-orange-500/20 rounded-lg flex items-center justify-center mb-6 transition-colors">
+                        <i class="fas fa-ship text-2xl text-orange-500"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-navy-900 group-hover:text-white mb-3 transition-colors">Ocean Freight</h4>
+                    <p class="text-gray-600 group-hover:text-gray-300 mb-6 transition-colors">Cost-effective FCL and LCL shipping options worldwide. Navigate global trade waters with confidence.</p>
+                    <a href="#" class="text-orange-500 font-semibold group-hover:text-orange-400 flex items-center gap-2">
+                        Learn more <i class="fas fa-arrow-right text-sm"></i>
+                    </a>
+                </div>
+
+                <!-- Service 3: Last Mile Delivery -->
+                <div class="group bg-gray-50 border border-gray-100 rounded-xl p-8 hover:bg-navy-900 hover:text-white transition-all duration-300 shadow-sm hover:shadow-xl cursor-pointer">
+                    <div class="w-14 h-14 bg-orange-100 group-hover:bg-orange-500/20 rounded-lg flex items-center justify-center mb-6 transition-colors">
+                        <i class="fas fa-truck text-2xl text-orange-500"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-navy-900 group-hover:text-white mb-3 transition-colors">Last Mile Delivery</h4>
+                    <p class="text-gray-600 group-hover:text-gray-300 mb-6 transition-colors">Efficient, trackable local deliveries ensuring your product reaches the customer's hands smoothly.</p>
+                    <a href="#" class="text-orange-500 font-semibold group-hover:text-orange-400 flex items-center gap-2">
+                        Learn more <i class="fas fa-arrow-right text-sm"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI Chat Widget Wrapper -->
+    <div id="ai-chat-widget" class="fixed bottom-6 right-6 z-50 flex flex-col items-end">
+        
+        <!-- Chat Window (Initially Hidden) -->
+        <div id="chat-window" class="hidden w-[350px] sm:w-[400px] h-[550px] max-h-[80vh] bg-white rounded-2xl shadow-2xl border border-gray-200 flex flex-col mb-4 overflow-hidden transform origin-bottom-right transition-all duration-300 scale-95 opacity-0">
+            
+            <!-- Chat Header -->
+            <div class="bg-navy-900 text-white p-4 flex justify-between items-center shrink-0" style="height: 72px;">
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-full bg-orange-500 flex items-center justify-center">
+                        <i class="fas fa-robot text-lg"></i>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-sm">Northstar Workplace Assistant</h4>
+                        <div class="flex items-center gap-2 mt-0.5">
+                            <div class="flex items-center gap-1 text-xs text-gray-300">
+                                <span class="w-2 h-2 rounded-full bg-green-400"></span> Online
+                            </div>
+                            <span class="text-gray-500 text-[10px]">•</span>
+                            <span class="text-[11px] text-orange-400 font-medium">Powered by Terra</span>
+                        </div>
+                    </div>
+                </div>
+                <button id="close-chat" class="text-gray-300 hover:text-white transition-colors p-2">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+
+            <!-- Copilot Studio Iframe Integration -->
+            <iframe 
+                src="https://copilotstudio.microsoft.com/environments/1f88683b-2d21-e5fe-8e0a-e140b8736f4a/bots/crf0a_terraworkplaceassistant_gUqz92/webchat?__version__=2&enableFileAttachment=false&cliAgent=true" 
+                frameborder="0" 
+                style="width: 100%; height: calc(100% - 72px); border: 0;">
+            </iframe>
+            
+        </div>
+
+        <!-- Floating Toggle Button -->
+        <button id="chat-toggle" class="w-16 h-16 bg-orange-500 hover:bg-orange-600 rounded-full shadow-xl shadow-orange-500/40 flex items-center justify-center text-white text-2xl transition-all transform hover:scale-105 animate-bounce-slight focus:outline-none z-50">
+            <i class="fas fa-comment-dots"></i>
+        </button>
+    </div>
+
+    <!-- Simplified Script for UI Toggle Only -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const chatToggle = document.getElementById('chat-toggle');
+            const chatWindow = document.getElementById('chat-window');
+            const closeChatBtn = document.getElementById('close-chat');
+
+            let isChatOpen = false;
+
+            function toggleChat() {
+                isChatOpen = !isChatOpen;
+                if (isChatOpen) {
+                    chatWindow.classList.remove('hidden');
+                    // Small delay to allow display:block to apply before animating
+                    setTimeout(() => {
+                        chatWindow.classList.remove('scale-95', 'opacity-0');
+                        chatWindow.classList.add('scale-100', 'opacity-100');
+                    }, 10);
+                    chatToggle.innerHTML = '<i class="fas fa-times"></i>';
+                    chatToggle.classList.remove('animate-bounce-slight');
+                } else {
+                    chatWindow.classList.remove('scale-100', 'opacity-100');
+                    chatWindow.classList.add('scale-95', 'opacity-0');
+                    setTimeout(() => {
+                        chatWindow.classList.add('hidden');
+                    }, 300); // Wait for transition to finish
+                    chatToggle.innerHTML = '<i class="fas fa-comment-dots"></i>';
+                    chatToggle.classList.add('animate-bounce-slight');
+                }
+            }
+
+            chatToggle.addEventListener('click', toggleChat);
+            closeChatBtn.addEventListener('click', toggleChat);
+        });
+    </script>
+</body>
+</html>
